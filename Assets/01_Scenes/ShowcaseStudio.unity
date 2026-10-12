@@ -3380,7 +3380,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1098369930}
   m_Layer: 0
-  m_Name: ShowRoom
+  m_Name: Studio
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20975,7 +20975,7 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 875037876555385825, guid: cef593a0d97d01b419e35c0367832351, type: 3}
-      insertIndex: -1
+      insertIndex: 0
       addedObject: {fileID: 1098369930}
     - targetCorrespondingSourceObject: {fileID: 6191806459850693347, guid: cef593a0d97d01b419e35c0367832351, type: 3}
       insertIndex: -1
