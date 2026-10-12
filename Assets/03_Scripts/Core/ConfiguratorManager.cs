@@ -66,6 +66,18 @@ public class ConfiguratorManager : MonoBehaviour
 
         switcher.Select(index);
     }
+    //외장 색 버튼 UI 연결(On Click에 연결 후 int 사용)
+    public void SelectExteriorOriginal() =>
+    SelectOption(OptionCategory.ExteriorColor, 0);
+
+    public void SelectExteriorWhite() =>
+        SelectOption(OptionCategory.ExteriorColor, 1);
+
+    public void SelectExteriorRed() =>
+        SelectOption(OptionCategory.ExteriorColor, 2);
+
+    public void SelectExteriorBlue() =>
+        SelectOption(OptionCategory.ExteriorColor, 3);
 
     //  모든 옵션을 기본값으로 되돌린다.
     public void ResetAll()
