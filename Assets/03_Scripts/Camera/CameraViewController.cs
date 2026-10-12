@@ -96,10 +96,42 @@ public class CameraViewController : MonoBehaviour
         SetMode(currentMode == CameraMode.Turntable ? CameraMode.Orbit : CameraMode.Turntable);
     }
 
-    //  INTERIOR VIEW: 실내 ↔ 메인
+    //  INTERIOR VIEW: 실내(항상 운전석에서 시작) ↔ 메인
     public void ToggleInteriorView()
     {
-        SetMode(currentMode == CameraMode.Interior ? CameraMode.Orbit : CameraMode.Interior);
+        if (currentMode == CameraMode.Interior)
+        {
+            SetMode(CameraMode.Orbit);
+        }
+        else
+        {
+            EnterInterior(0);
+        }
+    }
+
+    //  지정 좌석의 실내 시점으로 들어간다 (0 운전석, 1 조수석, 2 좌측 뒤, 3 우측 뒤)
+    public void EnterInterior(int seatIndex)
+    {
+        InteriorCamera interior = interiorCameraObject != null ? interiorCameraObject.GetComponent<InteriorCamera>() : null;
+
+        if (interior == null)
+        {
+            Debug.LogWarning($"[CameraViewController] {name}: interiorCameraObject에 InteriorCamera가 없습니다.", this);
+            return;
+        }
+
+        interior.MoveToSeat(seatIndex);
+        SetMode(CameraMode.Interior);
+    }
+
+    //  지금 화면을 그리고 있는 카메라 (SeatPortalButton이 버튼 위치 계산에 쓴다)
+    public Camera ActiveCamera
+    {
+        get
+        {
+            GameObject cameraObject = GetCameraObject(currentMode);
+            return cameraObject != null ? cameraObject.GetComponent<Camera>() : null;
+        }
     }
 
 
