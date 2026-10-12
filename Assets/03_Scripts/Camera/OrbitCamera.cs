@@ -38,7 +38,7 @@ public class OrbitCamera : MonoBehaviour
     [Header("줌")]
     [Tooltip("마우스 휠 줌 속도")]
     public float zoomSpeed = 5f;
-    public float minDistance = 3f;
+    public float minDistance = 2.5f;
     public float maxDistance = 12f;
 
     [Header("바닥 아래로 못 내려가게 제한")]
