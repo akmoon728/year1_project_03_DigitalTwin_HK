@@ -1715,7 +1715,7 @@ GameObject:
   - component: {fileID: 692699271}
   - component: {fileID: 692699272}
   m_Layer: 5
-  m_Name: CameraView
+  m_Name: UI_CameraView
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
