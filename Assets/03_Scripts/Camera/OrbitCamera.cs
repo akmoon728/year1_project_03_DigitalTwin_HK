@@ -41,9 +41,19 @@ public class OrbitCamera : MonoBehaviour
     public float minDistance = 2.5f;
     public float maxDistance = 12f;
 
-    [Header("바닥 아래로 못 내려가게 제한")]
-    public bool preventBelowFloor = true;
+    //[Header("바닥 아래로 못 내려가게 제한")]
+    //public bool preventBelowFloor = true;
+    //public float minCameraHeight = 0.3f;
+
+    [Header("카메라 높이 제한")]
+    [Tooltip("카메라 높이 제한 사용 여부")]
+    public bool limitCameraHeight = true;
+
+    [Tooltip("카메라가 내려갈 수 있는 최소 월드 Y 높이")]
     public float minCameraHeight = 0.3f;
+
+    [Tooltip("카메라가 올라갈 수 있는 최대 월드 Y 높이")]
+    public float maxCameraHeight = 5f;
 
     [Header("프리셋 이동")]
     [Tooltip("프리셋 지점까지 이동하는 시간(초)")]
@@ -230,9 +240,18 @@ public class OrbitCamera : MonoBehaviour
         //  기준점에서 뒤쪽으로 currentDistance만큼 떨어진 위치를 rotation만큼 돌린다
         Vector3 newPosition = center + rotation * new Vector3(0f, 0f, -currentDistance);
 
-        if (preventBelowFloor && newPosition.y < minCameraHeight)
+        //if (preventBelowFloor && newPosition.y < minCameraHeight)
+        //{
+        //    newPosition.y = minCameraHeight;
+        //}
+
+        if (limitCameraHeight)
         {
-            newPosition.y = minCameraHeight;
+            newPosition.y = Mathf.Clamp(
+                newPosition.y,
+                minCameraHeight,
+                maxCameraHeight
+            );
         }
 
         transform.position = newPosition;
