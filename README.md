@@ -1,8 +1,3 @@
-![ClassDiagram_Overview](./documents/classDiagram2_1_overview.png) <br />
-![ClassDiagram_Core](./documents/classDiagram2_2_core.png) <br />
-![ClassDiagram_OptionsData](./documents/classDiagram2_3_options_data.png) <br />
-![ClassDiagram_Camera](./documents/classDiagram2_4_camera.png) <br />
-![ClassDiagram_Interaction](./documents/classDiagram2_5_interaction.png) <br />
 
 
 
@@ -10,11 +5,15 @@
 ![Configurator_MainScreen](./documents/screenshot_main.png) <br />
 > [GitHub 저장소 이동](https://github.com/HJ-polarbear/HK_Car_Configurator)
 
-> 📝 **들어갈 내용**: 한 줄 소개 + 대표 이미지(또는 GIF) 1장 + 시연 영상 링크
-> 예) "Kia EV9 3D 모델의 외장·내장·휠을 바꾸고 실내 4개 좌석 시점까지 둘러보는 Unity 차량 컨피규레이터"
+본 프로젝트는 UNITY SOFTWARE 기반 디지털 트윈 프로젝트의 일환이며, <br />
+차량의 외장·내장·휠을 바꾸고 실내 4개 좌석 시점까지 둘러보는 차량 컨피규레이터다. <br />
+사용한 Kia EV9은 기아(주)의 상표이며 3D 모델은 교육 용도로 외부에서 임포트 해 사용하였으며, <br />
+이 프로젝트는 기아와 관련이 없음을 명시한다. <br />
 
 `Unity 6000.6.0f1` `URP` `Windows` `C#` · 팀 HK (문강호, 임현진) <br />
 최종 배포일: 2026.10.14
+
+> 📝 **들어갈 내용**: 시연 영상 링크
 
 ---
 
@@ -101,6 +100,11 @@ Assets/
 ## 7. 설계
 > 📝 클래스 다이어그램(현재 README의 PNG 5장 재사용), 옵션 선택 흐름 3~4줄
 > 자료: ClassDesign 2.2·4장, `documents/classDiagram2_*.png`
+![ClassDiagram_Overview](./documents/classDiagram2_1_overview.png) <br />
+![ClassDiagram_Core](./documents/classDiagram2_2_core.png) <br />
+![ClassDiagram_OptionsData](./documents/classDiagram2_3_options_data.png) <br />
+![ClassDiagram_Camera](./documents/classDiagram2_4_camera.png) <br />
+![ClassDiagram_Interaction](./documents/classDiagram2_5_interaction.png) <br />
 
 ## 8. 요구사항 달성 현황
 > 📝 SRS FR-01~14를 완료 / 부분 / 미구현으로 표시 (발표 양식 6.2 점검표와 같은 표)
