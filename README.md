@@ -1,6 +1,3 @@
-
-
-
 # HK Car Configurator
 ![Configurator_MainScreen](./documents/screenshot_main.png) <br />
 > [GitHub 저장소 이동](https://github.com/HJ-polarbear/HK_Car_Configurator)
