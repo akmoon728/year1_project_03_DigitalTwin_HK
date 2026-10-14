@@ -5,10 +5,9 @@
 ![Configurator_MainScreen](./documents/screenshot_main.png) <br />
 > [GitHub 저장소 이동](https://github.com/HJ-polarbear/HK_Car_Configurator)
 
-본 프로젝트는 UNITY SOFTWARE 기반 디지털 트윈 프로젝트의 일환이며, <br />
-차량의 외장·내장·휠을 바꾸고 실내 4개 좌석 시점까지 둘러보는 차량 컨피규레이터다. <br />
-사용한 Kia EV9은 기아(주)의 상표이며 3D 모델은 교육 용도로 외부에서 임포트 해 사용하였으며, <br />
-이 프로젝트는 기아와 관련이 없음을 명시한다. <br />
+본 프로젝트는 UNITY SOFTWARE 기반 디지털 트윈 프로젝트의 일환이다. <br />
+Kia EV9 3D 모델의 외장·내장·휠을 바꿔 보고, 쇼룸 안에서 차량 주위를 <br />
+돌거나 실내 4개 좌석에 앉아 둘러볼 수 있는 차량 컨피규레이터다. <br />
 
 `Unity 6000.6.0f1` `URP` `Windows` `C#` · 팀 HK (문강호, 임현진) <br />
 최종 배포일: 2026.10.14
@@ -36,12 +35,26 @@
 ---
 
 ## 1. 프로젝트 소개
+>[참고 자료](./documents/)
+
 > 📝 주제 선정 배경(양산형 자동차를 고른 이유), 사용자에게 보여주고 싶은 것, 핵심 구현 목표 3~4줄
-> 자료: SRS 1.1 목적·1.2 범위, 발표 양식 1.1~1.2
+### 배경과 목적
+학습 시간 차량 외부 옵션 변경 컨피규레이터에서 범위를 확장해 나가는 의의로, 여러 가지 추가 기능과의 조합을 삽입해 비교해보고자 추진하게 되었다. 이 프로젝트는 양산형 차량(Kia EV9)의 1:1 가상 모델을 주제로, 사용자가 실제 쇼룸에 들어온 것처럼 물리적 환경을 디지털 공간으로 복제해 그 결과를 3D로 바로 확인할 수 있는 Digital Twin 환경을 구축하는 것을 목표로 삼았다.
+
+### 핵심 구현 목표
+- 옵션 선택 후 1초 이내에 차량에 반영되는 외장·내장·휠 커스터마이징
+- 외부 궤도 카메라, 프리셋 시점, 자동 회전, 실내 시점을 오가는 카메라 연출
+- 옵션 데이터(ScriptableObject)만 추가하면 선택지를 늘릴 수 있는 구조
+- 서버 없이 실행되는 Windows 독립형 애플리케이션
+
 
 ## 2. 주요 기능
 > 📝 기능 동결(develop `96f6458`) 기준으로 **실제 구현된 것만** 표로. 기능마다 GIF/스크린샷 자리
-> 자료: QA 시트 TC 목록
+> TODO 이미지: 외장 색상 변경 GIF -->
+> TODO 이미지: 휠 교체 GIF -->
+> TODO 이미지: 내장 색상 변경 GIF -->
+> TODO 이미지: 카메라 프리셋·자동 회전 GIF -->
+> TODO 이미지: 실내 시점·좌석 이동 GIF -->
 
 | 기능 | 내용 | 미리보기 |
 |---|---|---|
@@ -49,9 +62,11 @@
 | 휠 교체 | Original / TypeA / TypeB / TypeC | (GIF) |
 | 내장 색상 | Black / Brown / Beige | (GIF) |
 | 창문 | ↑ ↓ 버튼으로 4개 창문 열기·닫기 | (GIF) |
-| 카메라 | 궤도 회전·확대, FULL / MID / CLOSE UP, AUTO ROTATE | (GIF) |
-| 실내 시점 | INTERIOR VIEW + 좌석 버튼으로 4개 좌석 간 이동 | (GIF) |
-| 쇼룸 연출 | 스튜디오 배경, 스포트라이트, 램프 | (이미지) |
+| 외부 카메라 | 마우스 드래그 회전, 휠 확대·축소, FULL SHOT / MID SHOT / CLOSE UP 프리셋 | (GIF) |
+| 자동 회전 | AUTO ROTATE로 차량 주위를 일정 속도로 회전 | (GIF) |
+| 실내 시점 | INTERIOR VIEW로 운전석 진입, 둘러보기 + 좌석 버튼으로 4개 좌석 간 이동 | (GIF) |
+| 쇼룸 연출 | 스튜디오 배경, 스포트라이트, 램프, 전조등·후미등 | (이미지) |
+
 
 ## 3. 실행 방법
 ### 3.1 빌드로 실행 (권장)
@@ -141,4 +156,15 @@ Assets/
 - [SRS](documents/) · [WBS](documents/) · [클래스 설계서](documents/) · [QA 시트](documents/)
 
 ## 14. 에셋 출처
-> 📝 차량 모델(EV9), 스튜디오·조명 에셋(URPLabStudio 등), 휠 모델의 출처와 라이선스
+> 📝 휠 모델의 출처와 라이선스
+
+| 에셋 | 사용처 | 제작자 | 출처 | 라이선스 |
+|---|---|---|---|---|
+| 2024 Kia EV9 GT-Line | 차량 모델 | [Ddiaz Design](https://sketchfab.com/ddiaz-design) | [Sketchfab](https://sketchfab.com/3d-models/2024-kia-ev9-gt-line-1e3c87edd3224342bc4eac5bf15a2d90) | (모델 페이지의 License 표기 그대로) |
+| URP Lab Studio | 쇼룸 배경·조명 | URPLabStudio | [Unity Asset Store](https://assetstore.unity.com/packages/3d/vehicles/land/urp-lab-studio-274828) | Standard Unity Asset Store EULA (유료) |
+| (확인 필요) | 교체 휠 TypeA·B·C | | | |
+
+"2024 Kia EV9 GT-Line" (https://sketchfab.com/3d-models/2024-kia-ev9-gt-line-1e3c87edd3224342bc4eac5bf15a2d90) by Ddiaz Design (https://sketchfab.com/ddiaz-design) is licensed under (라이선스 이름과 링크).
+본 프로젝트에서는 차체·내장 Material을 교체하고 씬 배치를 위해 일부 오브젝트를 정리했습니다.
+
+> Kia, EV9은 기아(주)의 상표입니다. 이 프로젝트는 학습 목적으로 제작되었으며 기아(주)와 관련이 없습니다.
