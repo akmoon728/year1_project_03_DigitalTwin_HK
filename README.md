@@ -9,7 +9,7 @@ Kia EV9 3D 모델의 외장·내장·휠을 바꿔 보고, 쇼룸 안에서 차�
 `Unity 6000.6.0f1` `URP` `Windows` `C#` · 팀 HK (문강호, 임현진) <br />
 최종 배포일: 2026.10.14
 
-> [시연 영상 링크(zipfile)](https://github.com/HJ-polarbear/HK_Car_Configurator/releases)
+> [시연 영상 링크(zipfile 다운로드)](https://github.com/HJ-polarbear/HK_Car_Configurator/releases)
 
 ---
 
