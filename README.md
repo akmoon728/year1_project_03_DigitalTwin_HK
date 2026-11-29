@@ -6,6 +6,8 @@
 Kia EV9 3D 모델의 외장·내장·휠을 바꿔 보고, 쇼룸 안에서 차량 주위를 <br />
 돌거나 실내 4개 좌석에 앉아 둘러볼 수 있는 차량 컨피규레이터다. <br />
 
+**FOR EDUCATIONAL PURPOSES ONLY - NOT FOR DISTRIBUTION**
+
 `Unity 6000.6.0f1` `URP` `Windows` `C#` · 팀 HK (문강호, 임현진) <br />
 최종 배포일: 2026.10.14
 
